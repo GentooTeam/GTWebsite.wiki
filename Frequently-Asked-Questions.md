@@ -1,0 +1,3 @@
+## Frequently Asked Questions
+### What are you going to do about hosting?
+After discussing this on IRC, we've settled on a somewhat distributed system where if one server goes down, we'll have a script set up to automatically switch to another "mirrored" server with another offshore hosting provider. Then behind all of these mirror servers there's an extremely secure database server that all of the mirrors use so there will, in theory never be any downtime.
