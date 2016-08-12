@@ -12,3 +12,7 @@ After discussing this on IRC, we've settled on a somewhat distributed system whe
 **3**) If you've ever used KickassTorrents for TVShows you know there's a button that says "View all Always Sunny in Philedelphia episodes" and its sorts them by episode. We will do the same, but for software, etc. so that you can sort a program by version number.
 
 **4**) This is still being debated, but it is possible that if the site becomes profitable we will give verified uploaders a certain amount of money based on non-adblocked download count, etc.
+
+### What does the website look like at the current stage?
+As of day 3, this is the current frontend and basic backend. (pre-search implementation)
+[http://i.pls.press/design.webm](http://i.pls.press/design.webm)
