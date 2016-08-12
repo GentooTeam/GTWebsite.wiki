@@ -4,7 +4,7 @@
 * Advanced search features
 * Login and social system with comments, upvotes to promote good torrents
 * .torrent file uploader
-* API to upload & edit files remotely
+* Developer-friendly API to upload & edit files remotely
 
 ### Crawler
 * .torrent files, magnet links
