@@ -1,3 +1,3 @@
-## [Features](https://github.com/GentooTeam/GTWebsite/wiki/Features)
+### [Features](https://github.com/GentooTeam/GTWebsite/wiki/Features)
 
-## [Frequently Asked Questions](https://github.com/GentooTeam/GTWebsite/wiki/Frequently-Asked-Questions)
+### [Frequently Asked Questions](https://github.com/GentooTeam/GTWebsite/wiki/Frequently-Asked-Questions)
